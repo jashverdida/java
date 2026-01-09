@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Hotel Asia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hotel Asia.</div>
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="rooms.html">Rooms & Dining</a></li>
+            <li><a href="rates.html">Room Rates</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="contact.html">Inquiries</a></li>
+            <li><a href="booking.html" class="btn-reservation">Book Now</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <div class="hero-section" style="height: 85vh; background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content">
+            <h5 style="color: #c5a059; letter-spacing: 2px; text-transform: uppercase;">Cebu City, Philippines</h5>
+            <h1 style="font-size: 3.5rem; margin: 10px 0 20px;">Comfort & Convenience <br> Where It Matters.</h1>
+            <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px;">The preferred sanctuary for Business Travelers, Tourists, and Medical Visitors.</p>
+            <a href="booking.html" class="btn-book">Book Your Stay</a>
+        </div>
+    </div>
+
+    <div class="container" style="position: relative; top: -50px; z-index: 10;">
+        <div class="quick-book-bar">
+            <div class="qb-item">
+                <label>Check In</label>
+                <input type="date">
+            </div>
+            <div class="qb-item">
+                <label>Check Out</label>
+                <input type="date">
+            </div>
+            <div class="qb-item">
+                <label>Guests</label>
+                <select>
+                    <option>1 Adult</option>
+                    <option>2 Adults</option>
+                    <option>Family</option>
+                </select>
+            </div>
+            <a href="booking.html" class="qb-btn">Check Availability</a>
+        </div>
+    </div>
+
+    <section class="container section-pad" style="padding-top: 0; padding-bottom: 20px;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2>Why Choose Hotel Asia?</h2>
+            <p>Strategically located in the Capitol Site.</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-box">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Medical Visitors</h3>
+                <p>Located immediately adjacent to Cebu Doctors' Hospital and minutes from Chong Hua. Peace of mind for patients and family.</p>
+            </div>
+            
+            <div class="feature-box">
+                <i class="fas fa-briefcase"></i>
+                <h3>Business Ready</h3>
+                <p>High-speed fiber internet, working desks, and proximity to government offices like the Capitol.</p>
+            </div>
+            
+            <div class="feature-box">
+                <i class="fas fa-map-marked-alt"></i>
+                <h3>Tourist Hub</h3>
+                <p>Easy access to Mango Avenue nightlife, Fuente Osmeña Circle, and Ayala Center Cebu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: white; padding: 20px 0 60px;">
+        <div class="container">
+            <div class="contact-layout"> <div class="contact-form-wrapper" style="padding: 0;">
+                     <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80" style="width: 100%; border-radius: 8px;" alt="Dining">
+                </div>
+                <div class="contact-text" style="display: flex; flex-direction: column; justify-content: center;">
+                    <h5 style="color: #c5a059;">Authentic Cuisine</h5>
+                    <h2 style="color: #0f172a; margin-bottom: 20px;">24/7 Japanese Dining</h2>
+                    <p>Experience our renowned in-house Japanese restaurant. Open 24/7 to serve late-night arrivals or early morning breakfasts.</p>
+                    <a href="rooms.html" class="btn-primary" style="width: auto; align-self: start; margin-top: 20px;">View Dining & Rooms</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: #0f172a; color: white; padding: 30px; text-align: center;">
+        <p>© 2026 Hotel Asia. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

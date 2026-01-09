@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | Hotel Asia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Hotel Asia.</div>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Dining</a></li>
+            <li><a href="rates.html">Room Rates</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="contact.html">Inquiries</a></li>
+            <li><a href="booking.html" class="active btn-reservation">Book Now</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <div class="hero-section" style="height: 40vh; background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content">
+            <h1>Reservation</h1>
+            <h5>Secure Your Stay</h5>
+        </div>
+    </div>
+
+    <div class="container section-pad">
+        <div class="booking-wrapper" style="max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            <h2 style="margin-bottom: 20px; color: #0f172a;">Guest Details</h2>
+            <form id="bookingForm">
+                
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 10px;">
+                    <div style="flex: 1; min-width: 200px;">
+                        <label>First Name</label>
+                        <input type="text" placeholder="Juan" required>
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <label>Middle Name</label>
+                        <input type="text" placeholder="(Optional)">
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Dela Cruz" required>
+                    </div>
+                </div>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="email@example.com" required>
+
+                <label>Phone Number</label>
+                <input type="text" placeholder="+63 900 000 0000" required>
+
+                <hr style="border: 0; border-top: 1px solid #ddd; margin: 30px 0;">
+
+                <h2 style="margin-bottom: 20px; color: #0f172a;">Stay Details</h2>
+                <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <div>
+                        <label>Check In</label>
+                        <input type="date" required>
+                    </div>
+                    <div>
+                        <label>Check Out</label>
+                        <input type="date" required>
+                    </div>
+                    <div>
+                        <label>Room Type</label>
+                        <select>
+                            <option>Standard King (₱2,500)</option>
+                            <option>Deluxe Twin (₱3,500)</option>
+                            <option>Executive Suite (₱5,000)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>Guests</label>
+                        <select>
+                            <option>1 Adult</option>
+                            <option>2 Adults</option>
+                            <option>3 Adults (Extra Bed)</option>
+                            <option>Family</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label style="margin-top: 20px;">Special Requests</label>
+                <textarea rows="3" placeholder="Airport pickup, early check-in, etc."></textarea>
+                
+                <button type="submit" class="btn-primary full-width" style="margin-top: 20px; padding: 15px;">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+    
+    <footer style="background: #0f172a; color: white; padding: 30px; text-align: center; margin-top: 50px;">
+        <p>© 2026 Hotel Asia. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiries | Hotel Asia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hotel Asia.</div>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Dining</a></li>
+            <li><a href="rates.html">Room Rates</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="contact.html" class="active">Inquiries</a></li>
+            <li><a href="booking.html" class="btn-reservation">Book Now</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <div class="hero-section" style="height: 40vh; background-image: url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content">
+            <h1>Inquiries</h1>
+            <h5>We are here to help</h5>
+        </div>
+    </div>
+
+    <section class="container section-pad">
+        <div class="contact-layout">
+            
+            <div class="contact-text">
+                <h2 style="margin-bottom: 20px; color: #0f172a;">Get in Touch</h2>
+                <p style="margin-bottom: 30px;">Have a question about hospital proximity, group rates, or long-term stays? Send us a message and our front desk will reply shortly.</p>
+                
+                <div style="margin-bottom: 20px;">
+                    <strong style="display:block; color:#c5a059;">Address</strong>
+                    <span style="display:flex; gap:10px; align-items:center;">
+                        <i class="fas fa-map-marker-alt" style="color:#0f172a;"></i> 
+                        11 Don Jose Avila St., Capitol Site, Cebu City
+                    </span>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <strong style="display:block; color:#c5a059;">Phone</strong>
+                    <span style="display:flex; gap:10px; align-items:center;">
+                        <i class="fas fa-phone" style="color:#0f172a;"></i> 
+                        (63.32) 255 8533
+                    </span>
+                </div>
+
+                <div style="margin-bottom: 30px;">
+                    <strong style="display:block; color:#c5a059;">Email</strong>
+                    <span style="display:flex; gap:10px; align-items:center;">
+                        <i class="fas fa-envelope" style="color:#0f172a;"></i> 
+                        info@hotelasiacebu.com
+                    </span>
+                </div>
+
+                <div class="inline-chat-trigger" onclick="toggleChat()">
+                    <div class="icon-box">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <strong>Need instant answers?</strong>
+                        <span style="display:block; font-size: 0.9rem; color: #666;">Click to chat with our Virtual Assistant</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="inquiryForm" style="background: #f8fafc; padding: 30px; border-radius: 8px;">
+                    <h3 style="margin-bottom: 20px;">Send a Message</h3>
+                    
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Juan Dela Cruz" required>
+                    
+                    <label>Email Address</label>
+                    <input type="email" placeholder="email@example.com" required>
+                    
+                    <label>Subject</label>
+                    <select>
+                        <option>General Inquiry</option>
+                        <option>Room Availability</option>
+                        <option>Long Term Stay</option>
+                        <option>Group Booking</option>
+                    </select>
+                    
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="How can we help you?" required></textarea>
+                    
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: #0f172a; color: white; padding: 30px; text-align: center; margin-top: 50px;">
+        <p>© 2026 Hotel Asia. All rights reserved.</p>
+    </footer>
+
+    <div id="chatOverlay" class="chat-overlay" onclick="toggleChat()"></div>
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <span>Guest Assistant</span>
+            <span class="close-chat" onclick="toggleChat()">&times;</span>
+        </div>
+        
+        <div class="chat-body" id="chatBody">
+            <div class="bot-msg">Welcome to Hotel Asia! 🏨 How can I help you today?</div>
+            
+            <div class="bot-msg" style="font-size: 0.85rem; background: #eef2ff; border: 1px solid #dbeafe;">
+                <i class="fas fa-info-circle" style="color:#c5a059; margin-right:5px;"></i>
+                I can assist you with details about our amenities. Please type a specific topic such as <strong>"Rates"</strong>, <strong>"Check-in"</strong>, <strong>"Dining"</strong>, or <strong>"Location"</strong>.
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type your inquiry here..." onkeypress="handleEnter(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

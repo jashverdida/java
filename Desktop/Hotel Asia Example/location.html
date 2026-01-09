@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location | Hotel Asia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Specific styles for the location list to make it look sharp */
+        .convenience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .loc-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        .loc-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .loc-list i {
+            color: #c5a059; /* Gold */
+            margin-right: 15px;
+            margin-top: 5px;
+            width: 20px;
+        }
+        .loc-list strong {
+            display: block;
+            color: #0f172a; /* Navy */
+        }
+        .contact-details p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-details i {
+            width: 25px;
+            color: #c5a059;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hotel Asia.</div>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="rooms.html">Rooms & Dining</a></li>
+            <li><a href="location.html" class="active">Location</a></li>
+            <li><a href="contact.html">Inquiries</a></li>
+            <li><a href="booking.html" class="btn-reservation">Book Now</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <div class="hero-section" style="height: 40vh;">
+        <div class="hero-content">
+            <h1>Our Location</h1>
+            <h5>Capitol Site, Cebu City</h5>
+        </div>
+    </div>
+
+    <section class="container section-pad">
+        
+        <div class="map-container" style="margin-bottom: 50px;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.352462615437!2d123.89066631535496!3d10.313656992636357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9994c9213190d%3A0x2098668478465627!2sHotel%20Asia!5e0!3m2!1sen!2sph!4v1625628293124!5m2!1sen!2sph" 
+            width="100%" height="450" style="border:0; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <div class="convenience-grid">
+            
+            <div class="contact-details">
+                <h2 style="margin-bottom: 20px;">Contact Information</h2>
+                <p>
+                    <i class="fas fa-map-marker-alt"></i> 
+                    <span>11 Don Jose Avila St., Capitol Site, <br>6000 Cebu City Philippines</span>
+                </p>
+                <p>
+                    <i class="fas fa-phone"></i> 
+                    <span>(63.32) 255-8533 / 255-8534 <br> 255-8535 / 255-8536</span>
+                </p>
+                <p>
+                    <i class="fas fa-envelope"></i> 
+                    <span>info@hotelasiacebu.com</span>
+                </p>
+                
+                <div style="background: #f8fafc; padding: 20px; border-radius: 8px; margin-top: 30px; border-left: 4px solid #c5a059;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Reliable Transport</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 0;">Reliable taxis are always waiting in front of the hotel entrance for your safety and convenience.</p>
+                </div>
+            </div>
+
+            <div>
+                <h2 style="margin-bottom: 20px;">Convenient Location</h2>
+                <p>Hotel ASIA is located in the heart of the city. The best Cebu City hospitals, convenience stores, banks, and malls are within walking distance. This accessibility is one of the unique features of our hotel.</p>
+                
+                <ul class="loc-list">
+                    <li>
+                        <i class="fas fa-hospital"></i>
+                        <div>
+                            <strong>Major Hospitals</strong>
+                            Cebu Doctors Hospital (3-min walk) <br>
+                            Chong Hua Hospital (7-min walk) <br>
+                            <span style="font-size: 0.85rem; color: #666;">*Japanese help desk available at Cebu Doctors</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-store"></i>
+                        <div>
+                            <strong>Convenience & Coffee</strong>
+                            Seven-Eleven (4-min walk) <br>
+                            Bo's Coffee (2-min walk)
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div>
+                            <strong>Banks</strong>
+                            BPI, BDO, Metrobank (4 to 8-min walk)
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-shopping-basket"></i>
+                        <div>
+                            <strong>Supermarkets</strong>
+                            Robinson's / FOODA (10-min walk)
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-shopping-bag"></i>
+                        <div>
+                            <strong>Shopping Malls</strong>
+                            Ayala Center (10-15 mins by taxi) <br>
+                            SM City Cebu (15-20 mins by taxi)
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="background: #0f172a; color: white; padding: 30px; text-align: center; margin-top: 50px;">
+        <p>© 2026 Hotel Asia. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
